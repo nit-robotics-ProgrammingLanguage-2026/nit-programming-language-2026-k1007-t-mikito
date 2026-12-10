@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1007"
+secret: "nmm2dsr0"
+owner:
+  username: "T-mikito"
+  id: 337734450
+  accepted_at: "2026-12-10T11:30:42Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1007-ai_vs_human_struct_sort"
+  branch: "main"
